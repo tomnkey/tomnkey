@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] gravityblast - gravityblast/gravityblast.com
+- [DeleteEvent] alex - pyca/verified-garbage
+- [CreateEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] bryanveloso - omnyist/synthform
+- [DeleteEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-11-30 12:06
+- [OmniRoute] 最后更新：2026-11-30 12:05
+- [ToolJet] 最后更新：2026-11-30 12:04
+- [status-app] 最后更新：2026-11-30 11:58
+- [multica] 最后更新：2026-11-30 11:44
+
+## 🚀 关注动态
 - [PullRequestEvent] bryanveloso - omnyist/synthform
 - [DeleteEvent] alex - pyca/verified-garbage
 - [DeleteEvent] alex - pyca/verified-garbage
