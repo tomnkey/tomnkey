@@ -22,6 +22,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
+- [CreateEvent] alex - pyca/verified-garbage
+- [CreateEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] alex - pyca/verified-garbage
+- [WatchEvent] bryanveloso - jetkvm/os-services
+- [DiscussionEvent] jkp - pingdotgg/t3code
+
+## 🌟 Star动态
+- [ToolJet] 最后更新：2026-12-03 04:58
+- [playwright] 最后更新：2026-12-03 04:58
+- [hermes-agent] 最后更新：2026-12-03 04:56
+- [OmniRoute] 最后更新：2026-12-03 04:55
+- [multica] 最后更新：2026-12-03 04:45
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
 - [PushEvent] alex - pyca/verified-garbage
 - [CreateEvent] alex - pyca/verified-garbage
 - [PushEvent] alex - pyca/verified-garbage
