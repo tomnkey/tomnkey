@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-03 23:01
+- [OmniRoute] 最后更新：2026-12-03 22:59
+- [playwright] 最后更新：2026-12-03 22:25
+- [ollama] 最后更新：2026-12-03 22:22
+- [status-app] 最后更新：2026-12-03 22:18
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
