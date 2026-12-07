@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewEvent] alex - pyca/cryptography
 
 ## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-07 22:03
+- [OmniRoute] 最后更新：2026-12-07 21:58
+- [ollama] 最后更新：2026-12-07 21:52
+- [status-app] 最后更新：2026-12-07 21:38
+- [status-go] 最后更新：2026-12-07 21:37
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [WatchEvent] bryanveloso - lukeslaboratory/pika-profiles
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/cryptography
+- [PullRequestReviewEvent] alex - pyca/cryptography
+
+## 🌟 Star动态
 - [playwright] 最后更新：2026-12-07 21:03
 - [ui] 最后更新：2026-12-07 21:02
 - [hermes-agent] 最后更新：2026-12-07 21:02
