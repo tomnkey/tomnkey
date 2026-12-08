@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-08 05:02
+- [hermes-agent] 最后更新：2026-12-08 05:01
+- [servers] 最后更新：2026-12-08 05:00
+- [ollama] 最后更新：2026-12-08 04:56
+- [ToolJet] 最后更新：2026-12-08 04:44
+
+## 🚀 关注动态
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-08 04:04
 - [multica] 最后更新：2026-12-08 04:03
 - [OmniRoute] 最后更新：2026-12-08 03:51
