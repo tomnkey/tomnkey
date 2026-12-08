@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [multica] 最后更新：2026-12-08 12:05
+- [status-app] 最后更新：2026-12-08 12:05
+- [hermes-agent] 最后更新：2026-12-08 11:37
+- [ToolJet] 最后更新：2026-12-08 11:04
+- [OmniRoute] 最后更新：2026-12-08 10:48
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [multica] 最后更新：2026-12-08 11:03
 - [status-app] 最后更新：2026-12-08 11:03
 - [ToolJet] 最后更新：2026-12-08 11:03
