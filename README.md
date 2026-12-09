@@ -23,6 +23,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [multica] 最后更新：2026-12-09 08:02
+- [hermes-agent] 最后更新：2026-12-09 08:00
+- [ToolJet] 最后更新：2026-12-09 08:00
+- [status-app] 最后更新：2026-12-09 07:42
+- [status-go] 最后更新：2026-12-09 07:39
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
