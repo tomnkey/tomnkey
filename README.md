@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [playwright] 最后更新：2026-12-09 20:02
+- [hermes-agent] 最后更新：2026-12-09 20:00
+- [multica] 最后更新：2026-12-09 19:59
+- [ollama] 最后更新：2026-12-09 19:50
+- [OmniRoute] 最后更新：2026-12-09 19:40
+
+## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
