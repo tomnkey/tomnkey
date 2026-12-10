@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [ForkEvent] bryanveloso - aabdelghani/corsair-xeneon-edge-linux
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [servers] 最后更新：2026-12-10 09:04
+- [multica] 最后更新：2026-12-10 09:04
+- [hermes-agent] 最后更新：2026-12-10 09:02
+- [ToolJet] 最后更新：2026-12-10 08:57
+- [OmniRoute] 最后更新：2026-12-10 08:43
+
+## 🚀 关注动态
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
