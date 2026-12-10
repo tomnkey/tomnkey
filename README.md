@@ -20,6 +20,25 @@ Here are some ideas to get you started:
 ## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [status-app] 最后更新：2026-12-10 10:55
+- [ToolJet] 最后更新：2026-12-10 10:52
+- [servers] 最后更新：2026-12-10 10:52
+- [hermes-agent] 最后更新：2026-12-10 10:46
+- [multica] 最后更新：2026-12-10 10:32
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
 - [ForkEvent] bryanveloso - aabdelghani/corsair-xeneon-edge-linux
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
