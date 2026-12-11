@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssuesEvent] alex - IBM/actionspz
+- [IssuesEvent] alex - IBM/actionspz
+- [IssuesEvent] alex - IBM/actionspz
+- [IssuesEvent] alex - IBM/actionspz
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-11 17:02
+- [hermes-agent] 最后更新：2026-12-11 16:58
+- [go-ethereum] 最后更新：2026-12-11 16:31
+- [status-app] 最后更新：2026-12-11 16:24
+- [ToolJet] 最后更新：2026-12-11 16:08
+
+## 🚀 关注动态
 - [IssuesEvent] alex - IBM/actionspz
 - [IssuesEvent] alex - IBM/actionspz
 - [IssuesEvent] alex - IBM/actionspz
