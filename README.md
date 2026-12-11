@@ -23,6 +23,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] alex - pyca/verified-garbage
 - [PullRequestEvent] alex - pyca/verified-garbage
 - [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-11 12:06
+- [multica] 最后更新：2026-12-11 11:57
+- [OmniRoute] 最后更新：2026-12-11 11:57
+- [go-ethereum] 最后更新：2026-12-11 11:56
+- [ToolJet] 最后更新：2026-12-11 11:53
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
 - [PushEvent] jkp - supertest-ai/nicely
 - [PushEvent] jkp - supertest-ai/nicely
 - [PushEvent] jkp - supertest-ai/nicely
