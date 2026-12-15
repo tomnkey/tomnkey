@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [WatchEvent] bryanveloso - seeARMS/keystone
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-15 16:04
+- [status-app] 最后更新：2026-12-15 16:02
+- [multica] 最后更新：2026-12-15 15:54
+- [status-go] 最后更新：2026-12-15 15:54
+- [ToolJet] 最后更新：2026-12-15 15:47
+
+## 🚀 关注动态
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - jkp/dotfiles
