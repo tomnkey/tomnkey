@@ -20,6 +20,25 @@ Here are some ideas to get you started:
 ## 🚀 关注动态
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [multica] 最后更新：2026-12-15 08:06
+- [hermes-agent] 最后更新：2026-12-15 08:03
+- [ToolJet] 最后更新：2026-12-15 07:53
+- [status-app] 最后更新：2026-12-15 07:50
+- [witr] 最后更新：2026-12-15 07:21
+
+## 🚀 关注动态
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [IssuesEvent] jkp - supertest-ai/nicely
