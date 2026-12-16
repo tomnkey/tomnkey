@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PushEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-16 15:03
+- [hermes-agent] 最后更新：2026-12-16 15:02
+- [ToolJet] 最后更新：2026-12-16 15:01
+- [status-app] 最后更新：2026-12-16 14:56
+- [ollama] 最后更新：2026-12-16 14:42
+
+## 🚀 关注动态
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [WatchEvent] bryanveloso - seeARMS/keystone
+- [CreateEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-16 14:04
 - [OmniRoute] 最后更新：2026-12-16 14:03
 - [status-app] 最后更新：2026-12-16 13:45
