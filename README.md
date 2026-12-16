@@ -20,6 +20,25 @@ Here are some ideas to get you started:
 ## 🚀 关注动态
 - [IssuesEvent] alex - rust-openssl/rust-openssl
 - [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [WatchEvent] bryanveloso - seeARMS/keystone
+- [CreateEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-16 14:04
+- [OmniRoute] 最后更新：2026-12-16 14:03
+- [status-app] 最后更新：2026-12-16 13:45
+- [status-go] 最后更新：2026-12-16 13:44
+- [multica] 最后更新：2026-12-16 13:15
+
+## 🚀 关注动态
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestReviewEvent] jkp - supertest-ai/nicely
