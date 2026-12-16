@@ -25,6 +25,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [WatchEvent] bryanveloso - seeARMS/keystone
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-16 13:03
+- [multica] 最后更新：2026-12-16 13:02
+- [OmniRoute] 最后更新：2026-12-16 13:01
+- [status-app] 最后更新：2026-12-16 12:56
+- [ToolJet] 最后更新：2026-12-16 12:49
+
+## 🚀 关注动态
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestReviewEvent] jkp - supertest-ai/nicely
 - [IssueCommentEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
