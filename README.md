@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [IssueCommentEvent] jkp - jkp/t3-placement-mcp
+- [IssueCommentEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [IssueCommentEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-16 18:04
+- [OmniRoute] 最后更新：2026-12-16 18:00
+- [ToolJet] 最后更新：2026-12-16 17:55
+- [status-app] 最后更新：2026-12-16 17:54
+- [ollama] 最后更新：2026-12-16 16:55
+
+## 🚀 关注动态
+- [IssueCommentEvent] jkp - jkp/t3-placement-mcp
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [IssueCommentEvent] jkp - jkp/t3-placement-mcp
