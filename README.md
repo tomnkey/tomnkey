@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PushEvent] alex - pyca/cryptography
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [WatchEvent] bryanveloso - seeARMS/keystone
+- [CreateEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-16 10:02
+- [multica] 最后更新：2026-12-16 09:57
+- [status-go] 最后更新：2026-12-16 09:47
+- [OmniRoute] 最后更新：2026-12-16 09:46
+- [status-app] 最后更新：2026-12-16 09:26
+
+## 🚀 关注动态
+- [PushEvent] alex - pyca/cryptography
 - [PullRequestReviewCommentEvent] jkp - supertest-ai/nicely
 - [IssuesEvent] bryanveloso - NousResearch/hermes-agent
 - [WatchEvent] bryanveloso - seeARMS/keystone
