@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-17 00:06
+- [ollama] 最后更新：2026-12-17 00:05
+- [OmniRoute] 最后更新：2026-12-17 00:01
+- [playwright] 最后更新：2026-12-16 23:56
+- [ToolJet] 最后更新：2026-12-16 22:31
+
+## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [CreateEvent] jkp - jkp/t3-placement-mcp
 - [IssuesEvent] alex - rust-openssl/rust-openssl
