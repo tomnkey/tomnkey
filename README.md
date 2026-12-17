@@ -26,6 +26,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [WatchEvent] bryanveloso - davewongillies/MiSTer-tailscale
 - [PullRequestEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-17 07:02
+- [OmniRoute] 最后更新：2026-12-17 06:54
+- [ollama] 最后更新：2026-12-17 06:54
+- [go-ethereum] 最后更新：2026-12-17 06:54
+- [multica] 最后更新：2026-12-17 06:50
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PushEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [WatchEvent] bryanveloso - davewongillies/MiSTer-tailscale
+- [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [PullRequestEvent] jkp - jkp/dotfiles
 
