@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-17 11:03
+- [ToolJet] 最后更新：2026-12-17 11:02
+- [hermes-agent] 最后更新：2026-12-17 11:01
+- [status-app] 最后更新：2026-12-17 11:00
+- [multica] 最后更新：2026-12-17 10:34
+
+## 🚀 关注动态
+- [PushEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PushEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [WatchEvent] bryanveloso - davewongillies/MiSTer-tailscale
+- [PullRequestEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-17 10:03
 - [status-app] 最后更新：2026-12-17 10:03
 - [status-go] 最后更新：2026-12-17 10:02
