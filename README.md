@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-18 04:58
+- [multica] 最后更新：2026-12-18 04:52
+- [ToolJet] 最后更新：2026-12-18 04:24
+- [servers] 最后更新：2026-12-18 04:17
+- [hermes-agent] 最后更新：2026-12-18 04:16
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - jkp/dotfiles
 - [PullRequestReviewEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - jkp/dotfiles
