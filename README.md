@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssueCommentEvent] alex - IBM/actionspz
+- [IssuesEvent] alex - IBM/actionspz
+- [IssueCommentEvent] alex - pyca/infra
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssuesEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssueCommentEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-18 22:59
+- [playwright] 最后更新：2026-12-18 22:52
+- [ollama] 最后更新：2026-12-18 22:44
+- [multica] 最后更新：2026-12-18 22:27
+- [migrate] 最后更新：2026-12-18 22:19
+
+## 🚀 关注动态
 - [IssueCommentEvent] alex - pyca/infra
 - [IssueCommentEvent] alex - pyca/bcrypt
 - [IssuesEvent] alex - pyca/bcrypt
