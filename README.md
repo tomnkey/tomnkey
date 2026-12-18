@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssueCommentEvent] alex - pyca/infra
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssuesEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-18 22:03
+- [multica] 最后更新：2026-12-18 21:59
+- [status-go] 最后更新：2026-12-18 21:41
+- [ollama] 最后更新：2026-12-18 21:27
+- [playwright] 最后更新：2026-12-18 21:23
+
+## 🚀 关注动态
 - [IssueCommentEvent] alex - pyca/bcrypt
 - [IssuesEvent] alex - pyca/bcrypt
 - [IssueCommentEvent] alex - pyca/bcrypt
