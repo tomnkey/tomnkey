@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [IssueCommentEvent] jkp - pingdotgg/t3code
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-18 02:02
+- [playwright] 最后更新：2026-12-18 01:58
+- [hermes-agent] 最后更新：2026-12-18 01:57
+- [ollama] 最后更新：2026-12-18 01:52
+- [multica] 最后更新：2026-12-18 01:30
+
+## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - jkp/dotfiles
 - [PullRequestReviewEvent] jkp - jkp/dotfiles
