@@ -21,6 +21,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - jkp/dotfiles
 - [PullRequestReviewEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [IssueCommentEvent] jkp - jkp/t3-placement-mcp
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-18 04:04
+- [servers] 最后更新：2026-12-18 04:02
+- [multica] 最后更新：2026-12-18 04:01
+- [ToolJet] 最后更新：2026-12-18 03:57
+- [hermes-agent] 最后更新：2026-12-18 03:54
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
 - [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [PullRequestEvent] jkp - jkp/dotfiles
