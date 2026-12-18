@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewCommentEvent] gravityblast - logos-blockchain/lez-programs
 
 ## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-18 21:00
+- [ollama] 最后更新：2026-12-18 20:59
+- [multica] 最后更新：2026-12-18 20:58
+- [OmniRoute] 最后更新：2026-12-18 20:26
+- [status-app] 最后更新：2026-12-18 19:53
+
+## 🚀 关注动态
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssuesEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] gravityblast - logos-blockchain/lez-programs
+- [PullRequestReviewCommentEvent] gravityblast - logos-blockchain/lez-programs
+
+## 🌟 Star动态
 - [multica] 最后更新：2026-12-18 20:03
 - [hermes-agent] 最后更新：2026-12-18 20:01
 - [status-app] 最后更新：2026-12-18 19:53
