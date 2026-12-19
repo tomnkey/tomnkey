@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [IssuesEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/cryptography
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestReviewCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - rust-openssl/rust-openssl
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-19 22:02
+- [OmniRoute] 最后更新：2026-12-19 21:59
+- [multica] 最后更新：2026-12-19 20:41
+- [ollama] 最后更新：2026-12-19 20:14
+- [witr] 最后更新：2026-12-19 13:05
+
+## 🚀 关注动态
 - [IssuesEvent] alex - pyca/cryptography
 - [PullRequestEvent] alex - pyca/cryptography
 - [PullRequestReviewEvent] alex - pyca/cryptography
