@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [IssueCommentEvent] alex - pyca/cryptography
 
 ## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-19 17:00
+- [OmniRoute] 最后更新：2026-12-19 16:53
+- [multica] 最后更新：2026-12-19 15:17
+- [witr] 最后更新：2026-12-19 13:05
+- [status-app] 最后更新：2026-12-19 12:52
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - rust-openssl/rust-openssl
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-19 16:00
 - [OmniRoute] 最后更新：2026-12-19 16:00
 - [multica] 最后更新：2026-12-19 15:17
