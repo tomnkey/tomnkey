@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [IssuesEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [IssueCommentEvent] alex - IBM/actionspz
+- [IssuesEvent] alex - IBM/actionspz
+- [IssueCommentEvent] alex - pyca/infra
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssuesEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/bcrypt
+- [IssueCommentEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-19 01:03
+- [playwright] 最后更新：2026-12-19 00:45
+- [ollama] 最后更新：2026-12-19 00:16
+- [status-app] 最后更新：2026-12-19 00:14
+- [multica] 最后更新：2026-12-18 22:27
+
+## 🚀 关注动态
 - [IssueCommentEvent] alex - IBM/actionspz
 - [IssuesEvent] alex - IBM/actionspz
 - [IssueCommentEvent] alex - pyca/infra
