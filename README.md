@@ -21,6 +21,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestReviewEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - rust-openssl/rust-openssl
+- [IssueCommentEvent] alex - pyca/cryptography
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-19 14:02
+- [multica] 最后更新：2026-12-19 13:54
+- [OmniRoute] 最后更新：2026-12-19 13:34
+- [witr] 最后更新：2026-12-19 13:05
+- [status-app] 最后更新：2026-12-19 12:52
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] jkp - jkp/dotfiles
 - [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
 - [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
