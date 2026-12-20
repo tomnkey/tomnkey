@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [IssuesEvent] alex - pyca/cryptography
 
 ## 🌟 Star动态
+- [servers] 最后更新：2026-12-20 07:03
+- [hermes-agent] 最后更新：2026-12-20 07:03
+- [OmniRoute] 最后更新：2026-12-20 06:59
+- [multica] 最后更新：2026-12-20 06:31
+- [playwright] 最后更新：2026-12-20 05:18
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [IssuesEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/verified-garbage
+- [IssuesEvent] bryanveloso - NousResearch/hermes-agent
+- [IssuesEvent] alex - pyca/cryptography
+
+## 🌟 Star动态
 - [OmniRoute] 最后更新：2026-12-20 06:03
 - [hermes-agent] 最后更新：2026-12-20 06:03
 - [playwright] 最后更新：2026-12-20 05:18
