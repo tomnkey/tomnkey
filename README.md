@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [IssueCommentEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] jkp - jkp/t3-placement-mcp
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - supertest-ai/review-workflow
+- [PullRequestEvent] jkp - supertest-ai/review-workflow
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/review-workflow
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-20 21:01
+- [hermes-agent] 最后更新：2026-12-20 20:58
+- [playwright] 最后更新：2026-12-20 20:42
+- [multica] 最后更新：2026-12-20 20:38
+- [status-go] 最后更新：2026-12-20 19:01
+
+## 🚀 关注动态
 - [PullRequestEvent] jkp - jkp/t3-placement-mcp
 - [IssueCommentEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
