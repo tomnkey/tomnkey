@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
+- [PullRequestReviewCommentEvent] alex - rust-openssl/rust-openssl
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [multica] 最后更新：2026-12-20 18:03
+- [hermes-agent] 最后更新：2026-12-20 18:02
+- [migrate] 最后更新：2026-12-20 17:57
+- [OmniRoute] 最后更新：2026-12-20 17:56
+- [status-go] 最后更新：2026-12-20 16:55
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
 - [PullRequestReviewEvent] alex - rust-openssl/rust-openssl
 - [PullRequestReviewCommentEvent] alex - rust-openssl/rust-openssl
 - [IssueCommentEvent] alex - pyca/cryptography
