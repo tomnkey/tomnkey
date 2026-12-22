@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [IssuesEvent] alex - pyca/bcrypt
+- [IssuesEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-22 14:04
+- [multica] 最后更新：2026-12-22 13:59
+- [OmniRoute] 最后更新：2026-12-22 13:57
+- [status-go] 最后更新：2026-12-22 13:45
+- [go-ethereum] 最后更新：2026-12-22 13:43
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
 - [IssuesEvent] alex - pyca/bcrypt
 - [IssuesEvent] alex - pyca/cryptography
 - [PullRequestEvent] alex - pyca/verified-garbage
