@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewEvent] jkp - jkp/dotfiles
 
 ## 🌟 Star动态
+- [hermes-agent] 最后更新：2026-12-22 03:03
+- [multica] 最后更新：2026-12-22 03:01
+- [OmniRoute] 最后更新：2026-12-22 02:48
+- [playwright] 最后更新：2026-12-22 02:31
+- [ToolJet] 最后更新：2026-12-22 02:14
+
+## 🚀 关注动态
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewCommentEvent] jkp - jkp/dotfiles
+- [PullRequestReviewEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
 - [playwright] 最后更新：2026-12-22 02:04
 - [ollama] 最后更新：2026-12-22 01:53
 - [hermes-agent] 最后更新：2026-12-22 01:51
