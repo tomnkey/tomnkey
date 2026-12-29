@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [DeleteEvent] alex - pyca/verified-garbage
 
 ## 🌟 Star动态
+- [orca] 最后更新：2026-12-29 21:03
+- [OmniRoute] 最后更新：2026-12-29 20:58
+- [hermes-agent] 最后更新：2026-12-29 20:57
+- [ToolJet] 最后更新：2026-12-29 20:47
+- [playwright] 最后更新：2026-12-29 20:41
+
+## 🚀 关注动态
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-29 20:04
 - [orca] 最后更新：2026-12-29 20:04
 - [OmniRoute] 最后更新：2026-12-29 20:00
