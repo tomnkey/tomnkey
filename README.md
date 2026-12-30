@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestReviewEvent] alex - pyca/infra
+- [PullRequestReviewCommentEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [PullRequestReviewCommentEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [PullRequestReviewCommentEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [PullRequestReviewCommentEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [PullRequestReviewCommentEvent] alex - pyca/infra
+
+## 🌟 Star动态
+- [orca] 最后更新：2026-12-30 02:04
+- [hermes-agent] 最后更新：2026-12-30 02:04
+- [OmniRoute] 最后更新：2026-12-30 01:47
+- [FeHelper] 最后更新：2026-12-30 01:45
+- [ollama] 最后更新：2026-12-30 01:38
+
+## 🚀 关注动态
 - [IssueCommentEvent] alex - pyca/cryptography
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [IssuesEvent] jkp - supertest-ai/nicely
