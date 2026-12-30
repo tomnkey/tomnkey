@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PushEvent] alex - pyca/cryptography
+- [DeleteEvent] alex - pyca/verified-garbage
+- [IssuesEvent] jkp - supertest-ai/nicely
+- [IssuesEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [orca] 最后更新：2026-12-30 09:03
+- [hermes-agent] 最后更新：2026-12-30 09:00
+- [ollama] 最后更新：2026-12-30 08:56
+- [status-app] 最后更新：2026-12-30 08:44
+- [multica] 最后更新：2026-12-30 08:42
+
+## 🚀 关注动态
 - [PushEvent] alex - pyca/cryptography
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [IssuesEvent] jkp - supertest-ai/nicely
