@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestReviewCommentEvent] alex - pyca/cryptography
+- [PullRequestReviewEvent] alex - pyca/pyopenssl
+- [PullRequestEvent] alex - pyca/cryptography
+- [PullRequestEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/pyopenssl
+- [PullRequestReviewEvent] alex - pyca/pyopenssl
+- [IssuesEvent] alex - pyca/cryptography
+- [IssuesEvent] alex - pyca/cryptography
+- [DeleteEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [orca] 最后更新：2026-12-30 04:04
+- [hermes-agent] 最后更新：2026-12-30 04:04
+- [go-ethereum] 最后更新：2026-12-30 03:56
+- [multica] 最后更新：2026-12-30 03:46
+- [ollama] 最后更新：2026-12-30 03:24
+
+## 🚀 关注动态
+- [PullRequestReviewEvent] alex - pyca/cryptography
 - [PullRequestReviewEvent] alex - pyca/bcrypt
 - [PullRequestReviewEvent] alex - pyca/infra
 - [PullRequestReviewEvent] alex - pyca/infra
