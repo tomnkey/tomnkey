@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PushEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [OmniRoute] 最后更新：2026-12-31 10:03
+- [orca] 最后更新：2026-12-31 10:03
+- [hermes-agent] 最后更新：2026-12-31 09:56
+- [ToolJet] 最后更新：2026-12-31 09:43
+- [status-app] 最后更新：2026-12-31 09:32
+
+## 🚀 关注动态
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] alex - pyca/pyopenssl
+- [DeleteEvent] alex - pyca/verified-garbage
+- [DeleteEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [orca] 最后更新：2026-12-31 09:03
 - [hermes-agent] 最后更新：2026-12-31 09:03
 - [OmniRoute] 最后更新：2026-12-31 09:03
