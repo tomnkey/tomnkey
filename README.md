@@ -19,6 +19,25 @@ Here are some ideas to get you started:
 <!--DYNAMIC-->
 ## 🚀 关注动态
 - [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] alex - pyca/cryptography
+- [DeleteEvent] alex - pyca/verified-garbage
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - supertest-ai/nicely
+- [DeleteEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [DeleteEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [orca] 最后更新：2026-12-31 04:04
+- [hermes-agent] 最后更新：2026-12-31 04:04
+- [OmniRoute] 最后更新：2026-12-31 04:00
+- [playwright] 最后更新：2026-12-31 03:08
+- [servers] 最后更新：2026-12-31 03:04
+
+## 🚀 关注动态
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
 - [DeleteEvent] alex - pyca/verified-garbage
 - [PushEvent] alex - pyca/cryptography
 - [PushEvent] alex - pyca/pyopenssl
