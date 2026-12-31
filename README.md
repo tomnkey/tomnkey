@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PushEvent] jkp - supertest-ai/nicely
 
 ## 🌟 Star动态
+- [orca] 最后更新：2026-12-31 01:03
+- [hermes-agent] 最后更新：2026-12-31 01:02
+- [playwright] 最后更新：2026-12-31 00:59
+- [servers] 最后更新：2026-12-31 00:54
+- [ollama] 最后更新：2026-12-31 00:19
+
+## 🚀 关注动态
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PushEvent] alex - pyca/pyopenssl
+- [PullRequestReviewEvent] alex - pyca/pyopenssl
+- [PullRequestReviewEvent] alex - pyca/pyopenssl
+- [PullRequestReviewEvent] alex - pyca/pyopenssl
+- [IssueCommentEvent] alex - pyca/pyopenssl
+- [DeleteEvent] alex - pyca/verified-garbage
+- [PushEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
 - [hermes-agent] 最后更新：2026-12-31 00:09
 - [orca] 最后更新：2026-12-31 00:09
 - [ollama] 最后更新：2026-12-31 00:09
