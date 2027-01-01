@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [DeleteEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [DeleteEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
+- [orca] 最后更新：2027-01-01 19:02
+- [hermes-agent] 最后更新：2027-01-01 19:02
+- [multica] 最后更新：2027-01-01 18:55
+- [servers] 最后更新：2027-01-01 18:54
+- [playwright] 最后更新：2027-01-01 18:53
+
+## 🚀 关注动态
 - [IssuesEvent] alex - sigstore/sigstore-js
 - [IssuesEvent] alex - sigstore/sigstore-js
 - [DeleteEvent] alex - pyca/infra
