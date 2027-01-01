@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PushEvent] jkp - supertest-ai/review-workflow
 
 ## 🌟 Star动态
+- [orca] 最后更新：2027-01-01 22:03
+- [hermes-agent] 最后更新：2027-01-01 22:01
+- [OmniRoute] 最后更新：2027-01-01 21:58
+- [playwright] 最后更新：2027-01-01 21:31
+- [servers] 最后更新：2027-01-01 21:21
+
+## 🚀 关注动态
+- [CommitCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [DeleteEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+
+## 🌟 Star动态
 - [orca] 最后更新：2027-01-01 21:03
 - [OmniRoute] 最后更新：2027-01-01 21:03
 - [hermes-agent] 最后更新：2027-01-01 21:01
