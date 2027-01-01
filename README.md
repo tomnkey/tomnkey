@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [CreateEvent] alex - pyca/verified-garbage
 
 ## 🌟 Star动态
+- [orca] 最后更新：2027-01-01 06:06
+- [hermes-agent] 最后更新：2027-01-01 06:04
+- [OmniRoute] 最后更新：2027-01-01 05:39
+- [ToolJet] 最后更新：2027-01-01 05:28
+- [multica] 最后更新：2027-01-01 05:08
+
+## 🚀 关注动态
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [DeleteEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [DeleteEvent] alex - pyca/verified-garbage
+- [CreateEvent] alex - pyca/verified-garbage
+
+## 🌟 Star动态
 - [orca] 最后更新：2027-01-01 05:03
 - [OmniRoute] 最后更新：2027-01-01 05:03
 - [hermes-agent] 最后更新：2027-01-01 05:03
