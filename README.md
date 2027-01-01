@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [PullRequestReviewEvent] alex - pyca/infra
+- [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [PushEvent] jkp - supertest-ai/review-workflow
+- [DeleteEvent] alex - pyca/verified-garbage
+- [CreateEvent] alex - pyca/verified-garbage
+- [DeleteEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+
+## 🌟 Star动态
+- [OmniRoute] 最后更新：2027-01-01 02:05
+- [orca] 最后更新：2027-01-01 02:05
+- [ollama] 最后更新：2027-01-01 02:03
+- [hermes-agent] 最后更新：2027-01-01 02:02
+- [SmsForwarder] 最后更新：2027-01-01 01:18
+
+## 🚀 关注动态
 - [WatchEvent] bryanveloso - rorygallagher2024/glasshouse
 - [PushEvent] jkp - supertest-ai/review-workflow
 - [PushEvent] jkp - supertest-ai/review-workflow
