@@ -25,6 +25,25 @@ Here are some ideas to get you started:
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - supertest-ai/nicely
+- [PushEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+
+## 🌟 Star动态
+- [orca] 最后更新：2027-01-02 15:02
+- [hermes-agent] 最后更新：2027-01-02 15:02
+- [OmniRoute] 最后更新：2027-01-02 14:54
+- [multica] 最后更新：2027-01-02 14:19
+- [MiniSkydive] 最后更新：2027-01-02 12:03
+
+## 🚀 关注动态
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [PullRequestEvent] jkp - jkp/dotfiles
 - [IssueCommentEvent] alex - certifi/python-certifi
