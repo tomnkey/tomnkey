@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [PullRequestReviewEvent] alex - pyca/infra
 
 ## 🌟 Star动态
+- [orca] 最后更新：2027-01-02 10:03
+- [OmniRoute] 最后更新：2027-01-02 09:54
+- [hermes-agent] 最后更新：2027-01-02 09:53
+- [multica] 最后更新：2027-01-02 09:51
+- [playwright] 最后更新：2027-01-02 09:01
+
+## 🚀 关注动态
+- [IssueCommentEvent] alex - certifi/python-certifi
+- [PullRequestEvent] alex - certifi/python-certifi
+- [WatchEvent] bryanveloso - soxoj/maigret
+- [CommitCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [IssuesEvent] alex - sigstore/sigstore-js
+- [DeleteEvent] alex - pyca/infra
+- [PullRequestReviewEvent] alex - pyca/infra
+
+## 🌟 Star动态
 - [orca] 最后更新：2027-01-02 09:02
 - [playwright] 最后更新：2027-01-02 09:01
 - [multica] 最后更新：2027-01-02 09:00
