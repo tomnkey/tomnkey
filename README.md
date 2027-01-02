@@ -30,6 +30,25 @@ Here are some ideas to get you started:
 - [IssueCommentEvent] alex - certifi/python-certifi
 
 ## 🌟 Star动态
+- [orca] 最后更新：2027-01-02 14:03
+- [OmniRoute] 最后更新：2027-01-02 14:01
+- [multica] 最后更新：2027-01-02 13:57
+- [hermes-agent] 最后更新：2027-01-02 13:55
+- [MiniSkydive] 最后更新：2027-01-02 12:03
+
+## 🚀 关注动态
+- [PullRequestReviewEvent] alex - pyca/cryptography
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] alex - certifi/python-certifi
+
+## 🌟 Star动态
 - [orca] 最后更新：2027-01-02 13:02
 - [multica] 最后更新：2027-01-02 13:01
 - [OmniRoute] 最后更新：2027-01-02 12:45
