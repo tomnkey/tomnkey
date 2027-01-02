@@ -18,6 +18,25 @@ Here are some ideas to get you started:
 <!--START_SECTION:dynamic-->
 <!--DYNAMIC-->
 ## 🚀 关注动态
+- [PullRequestEvent] jkp - supertest-ai/nicely
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [PullRequestEvent] jkp - jkp/dotfiles
+- [IssueCommentEvent] alex - certifi/python-certifi
+- [PullRequestEvent] alex - certifi/python-certifi
+- [WatchEvent] bryanveloso - soxoj/maigret
+- [CommitCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssueCommentEvent] alex - pyca/cryptography
+- [IssuesEvent] alex - sigstore/sigstore-js
+
+## 🌟 Star动态
+- [orca] 最后更新：2027-01-02 12:04
+- [MiniSkydive] 最后更新：2027-01-02 12:03
+- [OmniRoute] 最后更新：2027-01-02 11:57
+- [ui] 最后更新：2027-01-02 11:49
+- [multica] 最后更新：2027-01-02 11:39
+
+## 🚀 关注动态
 - [IssueCommentEvent] alex - certifi/python-certifi
 - [PullRequestEvent] alex - certifi/python-certifi
 - [WatchEvent] bryanveloso - soxoj/maigret
